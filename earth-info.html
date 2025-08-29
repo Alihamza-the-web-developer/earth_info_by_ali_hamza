@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Information About Earth - Our Planet's Details</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-globe-americas"></i>
+                <span>Earth Explorer</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="save-earth.html" class="nav-link">Save Earth</a></li>
+                <li><a href="earth-history.html" class="nav-link">History</a></li>
+                <li><a href="earth-info.html" class="nav-link active">Info</a></li>
+                <li><a href="articles.html" class="nav-link">Articles</a></li>
+                <li><a href="facts.html" class="nav-link">Facts</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero info-hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Complete Information About
+                        <span class="gradient-text">Planet Earth</span>
+                    </h1>
+                    <p class="hero-description">
+                        Discover detailed information about our planet's composition, geography, oceans, 
+                        continents, and the incredible statistics that make Earth unique in our solar system.
+                    </p>
+                </div>
+                <div class="hero-image">
+                    <img src="https://pixabay.com/get/gd1938b489a86c4229f9292045902971a975033d2f3f478203fb37788f5e67f7a809ee78506611927bb80a60d2bf46ab1eaf9e41de5606a5fc4b05436acdff7e9_1280.jpg" alt="Earth Information" class="info-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Basic Earth Stats -->
+        <section class="earth-stats">
+            <div class="container">
+                <h2 class="section-title">Earth's Basic Statistics</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-ruler"></i></div>
+                        <div class="stat-number">12,742</div>
+                        <div class="stat-unit">km</div>
+                        <div class="stat-label">Diameter</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-globe"></i></div>
+                        <div class="stat-number">510.1</div>
+                        <div class="stat-unit">million km²</div>
+                        <div class="stat-label">Surface Area</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-weight-hanging"></i></div>
+                        <div class="stat-number">5.97</div>
+                        <div class="stat-unit">× 10²⁴ kg</div>
+                        <div class="stat-label">Mass</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-thermometer-half"></i></div>
+                        <div class="stat-number">15</div>
+                        <div class="stat-unit">°C</div>
+                        <div class="stat-label">Average Temperature</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-clock"></i></div>
+                        <div class="stat-number">24</div>
+                        <div class="stat-unit">hours</div>
+                        <div class="stat-label">Day Length</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-calendar"></i></div>
+                        <div class="stat-number">365.25</div>
+                        <div class="stat-unit">days</div>
+                        <div class="stat-label">Year Length</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Water vs Land Section -->
+        <section class="water-land-section">
+            <div class="container">
+                <h2 class="section-title">Earth's Surface Composition</h2>
+                <div class="composition-content">
+                    <div class="composition-chart">
+                        <canvas id="surfaceChart"></canvas>
+                    </div>
+                    <div class="composition-details">
+                        <div class="composition-item water">
+                            <div class="composition-header">
+                                <i class="fas fa-tint"></i>
+                                <h3>Water Coverage</h3>
+                                <span class="percentage">71%</span>
+                            </div>
+                            <div class="composition-info">
+                                <p>Earth's surface is dominated by water, earning it the nickname "The Blue Planet"</p>
+                                <ul>
+                                    <li>Oceans: 361.9 million km²</li>
+                                    <li>Lakes: 2.7 million km²</li>
+                                    <li>Rivers and streams: 0.6 million km²</li>
+                                    <li>Ice caps and glaciers: 15.9 million km²</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="composition-item land">
+                            <div class="composition-header">
+                                <i class="fas fa-mountain"></i>
+                                <h3>Land Coverage</h3>
+                                <span class="percentage">29%</span>
+                            </div>
+                            <div class="composition-info">
+                                <p>Land areas provide habitat for terrestrial life and human civilization</p>
+                                <ul>
+                                    <li>Continents: 148.3 million km²</li>
+                                    <li>Islands: 9.8 million km²</li>
+                                    <li>Forests: 31% of land area</li>
+                                    <li>Deserts: 33% of land area</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Oceans Section -->
+        <section class="oceans-section">
+            <div class="container">
+                <h2 class="section-title">The Five Oceans of Earth</h2>
+                <div class="oceans-grid">
+                    <div class="ocean-card pacific">
+                        <div class="ocean-header">
+                            <h3>Pacific Ocean</h3>
+                            <span class="ocean-size">Largest Ocean</span>
+                        </div>
+                        <div class="ocean-stats">
+                            <div class="ocean-stat">
+                                <span class="stat-number">165.2</span>
+                                <span class="stat-unit">million km²</span>
+                            </div>
+                            <div class="ocean-stat">
+                                <span class="stat-number">10,994</span>
+                                <span class="stat-unit">m deepest point</span>
+                            </div>
+                        </div>
+                        <div class="ocean-info">
+                            <p>The Pacific Ocean is the largest and deepest ocean, covering about 46% of Earth's water surface. It contains the Mariana Trench, the deepest point on Earth.</p>
+                            <ul>
+                                <li>Covers 1/3 of Earth's surface</li>
+                                <li>Contains over 25,000 islands</li>
+                                <li>Home to the Ring of Fire</li>
+                                <li>Rich in marine biodiversity</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="ocean-card atlantic">
+                        <div class="ocean-header">
+                            <h3>Atlantic Ocean</h3>
+                            <span class="ocean-size">Second Largest</span>
+                        </div>
+                        <div class="ocean-stats">
+                            <div class="ocean-stat">
+                                <span class="stat-number">106.4</span>
+                                <span class="stat-unit">million km²</span>
+                            </div>
+                            <div class="ocean-stat">
+                                <span class="stat-number">8,486</span>
+                                <span class="stat-unit">m deepest point</span>
+                            </div>
+                        </div>
+                        <div class="ocean-info">
+                            <p>The Atlantic Ocean separates Europe and Africa from the Americas. It's known for its distinctive S-shape and the Mid-Atlantic Ridge.</p>
+                            <ul>
+                                <li>Young ocean, still expanding</li>
+                                <li>Major shipping routes</li>
+                                <li>Rich fishing grounds</li>
+                                <li>Site of the Titanic sinking</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="ocean-card indian">
+                        <div class="ocean-header">
+                            <h3>Indian Ocean</h3>
+                            <span class="ocean-size">Third Largest</span>
+                        </div>
+                        <div class="ocean-stats">
+                            <div class="ocean-stat">
+                                <span class="stat-number">70.6</span>
+                                <span class="stat-unit">million km²</span>
+                            </div>
+                            <div class="ocean-stat">
+                                <span class="stat-number">7,258</span>
+                                <span class="stat-unit">m deepest point</span>
+                            </div>
+                        </div>
+                        <div class="ocean-info">
+                            <p>The Indian Ocean is bounded by Africa, Asia, Australia, and Antarctica. It's the warmest ocean and experiences monsoon weather patterns.</p>
+                            <ul>
+                                <li>Warmest ocean basin</li>
+                                <li>Important trade routes</li>
+                                <li>Monsoon climate influence</li>
+                                <li>Rich coral reef systems</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="ocean-card southern">
+                        <div class="ocean-header">
+                            <h3>Southern Ocean</h3>
+                            <span class="ocean-size">Fourth Largest</span>
+                        </div>
+                        <div class="ocean-stats">
+                            <div class="ocean-stat">
+                                <span class="stat-number">20.3</span>
+                                <span class="stat-unit">million km²</span>
+                            </div>
+                            <div class="ocean-stat">
+                                <span class="stat-number">7,236</span>
+                                <span class="stat-unit">m deepest point</span>
+                            </div>
+                        </div>
+                        <div class="ocean-info">
+                            <p>The Southern Ocean surrounds Antarctica and is characterized by strong winds and currents. It plays a crucial role in global climate regulation.</p>
+                            <ul>
+                                <li>Newest recognized ocean (2000)</li>
+                                <li>Strongest ocean currents</li>
+                                <li>Critical for climate regulation</li>
+                                <li>Unique polar ecosystem</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="ocean-card arctic">
+                        <div class="ocean-header">
+                            <h3>Arctic Ocean</h3>
+                            <span class="ocean-size">Smallest Ocean</span>
+                        </div>
+                        <div class="ocean-stats">
+                            <div class="ocean-stat">
+                                <span class="stat-number">14.1</span>
+                                <span class="stat-unit">million km²</span>
+                            </div>
+                            <div class="ocean-stat">
+                                <span class="stat-number">5,449</span>
+                                <span class="stat-unit">m deepest point</span>
+                            </div>
+                        </div>
+                        <div class="ocean-info">
+                            <p>The Arctic Ocean is the smallest and shallowest ocean, largely covered by sea ice. It's rapidly changing due to climate change.</p>
+                            <ul>
+                                <li>Mostly covered by sea ice</li>
+                                <li>Polar bear habitat</li>
+                                <li>Rich in oil and gas</li>
+                                <li>Affected by climate change</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Continents Section -->
+        <section class="continents-section">
+            <div class="container">
+                <h2 class="section-title">The Seven Continents</h2>
+                <div class="continents-grid">
+                    <div class="continent-card asia">
+                        <div class="continent-header">
+                            <h3>Asia</h3>
+                            <span class="continent-size">Largest Continent</span>
+                        </div>
+                        <div class="continent-stats">
+                            <div class="continent-stat">
+                                <span class="stat-number">44.6</span>
+                                <span class="stat-unit">million km²</span>
+                            </div>
+                            <div class="continent-stat">
+                                <span class="stat-number">4.6</span>
+                                <span class="stat-unit">billion people</span>
+                            </div>
+                        </div>
+                        <div class="continent-info">
+                            <p>Asia is the largest continent, covering 30% of Earth's land area and home to 60% of the world's population.</p>
+                            <ul>
+                                <li>50 countries including China and India</li>
+                                <li>Mount Everest (8,849m) - highest peak</li>
+                                <li>Diverse climates and ecosystems</li>
+                                <li>Birthplace of major religions</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="continent-card africa">
+                        <div class="continent-header">
+                            <h3>Africa</h3>
+                            <span class="continent-size">Second Largest</span>
+                        </div>
+                        <div class="continent-stats">
+                            <div class="continent-stat">
+                                <span class="stat-number">30.3</span>
+                                <span class="stat-unit">million km²</span>
+                            </div>
+                            <div class="continent-stat">
+                                <span class="stat-number">1.4</span>
+                                <span class="stat-unit">billion people</span>
+                            </div>
+                        </div>
+                        <div class="continent-info">
+                            <p>Africa is known as the "Cradle of Humanity" where modern humans first evolved and spread across the world.</p>
+                            <ul>
+                                <li>54 countries with diverse cultures</li>
+                                <li>Sahara Desert - world's largest hot desert</li>
+                                <li>Rich wildlife and biodiversity</li>
+                                <li>Abundant natural resources</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="continent-card north-america">
+                        <div class="continent-header">
+                            <h3>North America</h3>
+                            <span class="continent-size">Third Largest</span>
+                        </div>
+                        <div class="continent-stats">
+                            <div class="continent-stat">
+                                <span class="stat-number">24.7</span>
+                                <span class="stat-unit">million km²</span>
+                            </div>
+                            <div class="continent-stat">
+                                <span class="stat-number">579</span>
+                                <span class="stat-unit">million people</span>
+                            </div>
+                        </div>
+                        <div class="continent-info">
+                            <p>North America extends from the Arctic to Central America, featuring diverse landscapes from tundra to tropical forests.</p>
+                            <ul>
+                                <li>23 countries including USA, Canada, Mexico</li>
+                                <li>Great Lakes - largest freshwater system</li>
+                                <li>Rocky Mountains and Appalachians</li>
+                                <li>Major economic powerhouse</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="continent-card south-america">
+                        <div class="continent-header">
+                            <h3>South America</h3>
+                            <span class="continent-size">Fourth Largest</span>
+                        </div>
+                        <div class="continent-stats">
+                            <div class="continent-stat">
+                                <span class="stat-number">17.8</span>
+                                <span class="stat-unit">million km²</span>
+                            </div>
+                            <div class="continent-stat">
+                                <span class="stat-number">434</span>
+                                <span class="stat-unit">million people</span>
+                            </div>
+                        </div>
+                        <div class="continent-info">
+                            <p>South America is home to the Amazon rainforest, the "lungs of the Earth," and the Andes mountain range.</p>
+                            <ul>
+                                <li>12 countries with rich cultures</li>
+                                <li>Amazon rainforest - largest tropical forest</li>
+                                <li>Andes Mountains - longest mountain range</li>
+                                <li>Incredible biodiversity</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="continent-card antarctica">
+                        <div class="continent-header">
+                            <h3>Antarctica</h3>
+                            <span class="continent-size">Fifth Largest</span>
+                        </div>
+                        <div class="continent-stats">
+                            <div class="continent-stat">
+                                <span class="stat-number">14.2</span>
+                                <span class="stat-unit">million km²</span>
+                            </div>
+                            <div class="continent-stat">
+                                <span class="stat-number">0</span>
+                                <span class="stat-unit">permanent residents</span>
+                            </div>
+                        </div>
+                        <div class="continent-info">
+                            <p>Antarctica is the coldest, driest, and windiest continent, covered almost entirely by ice.</p>
+                            <ul>
+                                <li>98% covered by ice sheet</li>
+                                <li>Contains 70% of world's freshwater</li>
+                                <li>Temperatures as low as -89°C</li>
+                                <li>Important for climate research</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="continent-card europe">
+                        <div class="continent-header">
+                            <h3>Europe</h3>
+                            <span class="continent-size">Sixth Largest</span>
+                        </div>
+                        <div class="continent-stats">
+                            <div class="continent-stat">
+                                <span class="stat-number">10.2</span>
+                                <span class="stat-unit">million km²</span>
+                            </div>
+                            <div class="continent-stat">
+                                <span class="stat-number">748</span>
+                                <span class="stat-unit">million people</span>
+                            </div>
+                        </div>
+                        <div class="continent-info">
+                            <p>Europe is a peninsula of the Eurasian landmass, known for its rich history, culture, and high development.</p>
+                            <ul>
+                                <li>44 countries with diverse languages</li>
+                                <li>Birthplace of Western civilization</li>
+                                <li>High population density</li>
+                                <li>Major cultural and economic influence</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="continent-card oceania">
+                        <div class="continent-header">
+                            <h3>Oceania</h3>
+                            <span class="continent-size">Smallest Continent</span>
+                        </div>
+                        <div class="continent-stats">
+                            <div class="continent-stat">
+                                <span class="stat-number">8.6</span>
+                                <span class="stat-unit">million km²</span>
+                            </div>
+                            <div class="continent-stat">
+                                <span class="stat-number">45</span>
+                                <span class="stat-unit">million people</span>
+                            </div>
+                        </div>
+                        <div class="continent-info">
+                            <p>Oceania includes Australia and thousands of Pacific islands, known for unique wildlife and marine ecosystems.</p>
+                            <ul>
+                                <li>14 countries and many territories</li>
+                                <li>Great Barrier Reef - largest coral system</li>
+                                <li>Unique endemic species</li>
+                                <li>Diverse island cultures</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Earth Layers Section -->
+        <section class="earth-layers">
+            <div class="container">
+                <h2 class="section-title">Earth's Internal Structure</h2>
+                <div class="layers-content">
+                    <div class="layers-diagram">
+                        <div class="earth-cross-section">
+                            <div class="layer crust">
+                                <span class="layer-label">Crust</span>
+                            </div>
+                            <div class="layer mantle">
+                                <span class="layer-label">Mantle</span>
+                            </div>
+                            <div class="layer outer-core">
+                                <span class="layer-label">Outer Core</span>
+                            </div>
+                            <div class="layer inner-core">
+                                <span class="layer-label">Inner Core</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="layers-info">
+                        <div class="layer-detail">
+                            <h3><i class="fas fa-layer-group"></i> Crust</h3>
+                            <p><strong>Thickness:</strong> 5-70 km</p>
+                            <p><strong>Composition:</strong> Solid rock (granite, basalt)</p>
+                            <p><strong>Temperature:</strong> 0°C to 1,000°C</p>
+                            <p>The thin outermost layer where we live, making up less than 1% of Earth's volume.</p>
+                        </div>
+                        <div class="layer-detail">
+                            <h3><i class="fas fa-fire"></i> Mantle</h3>
+                            <p><strong>Thickness:</strong> 2,900 km</p>
+                            <p><strong>Composition:</strong> Hot, dense rock</p>
+                            <p><strong>Temperature:</strong> 1,000°C to 3,700°C</p>
+                            <p>The largest layer, making up 84% of Earth's volume. Convection here drives plate tectonics.</p>
+                        </div>
+                        <div class="layer-detail">
+                            <h3><i class="fas fa-certificate"></i> Outer Core</h3>
+                            <p><strong>Thickness:</strong> 2,300 km</p>
+                            <p><strong>Composition:</strong> Liquid iron and nickel</p>
+                            <p><strong>Temperature:</strong> 4,000°C to 6,000°C</p>
+                            <p>Liquid metal layer that generates Earth's magnetic field through convection currents.</p>
+                        </div>
+                        <div class="layer-detail">
+                            <h3><i class="fas fa-circle"></i> Inner Core</h3>
+                            <p><strong>Radius:</strong> 1,220 km</p>
+                            <p><strong>Composition:</strong> Solid iron and nickel</p>
+                            <p><strong>Temperature:</strong> 5,000°C to 6,000°C</p>
+                            <p>The solid center of Earth, as hot as the Sun's surface but solid due to extreme pressure.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-globe-americas"></i> Earth Explorer</h3>
+                    <p>Discover, learn, and protect our beautiful planet Earth.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="save-earth.html">Save Earth</a></li>
+                        <li><a href="earth-history.html">History</a></li>
+                        <li><a href="earth-info.html">Information</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="articles.html">Articles</a></li>
+                        <li><a href="facts.html">Facts</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope"></i> kakarotgoku1237@gmail.com</p>
+                    <p><i class="fas fa-globe"></i> Earth Explorer Website</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Earth Explorer. Created by Ali Hamza. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Surface composition chart
+        const ctx = document.getElementById('surfaceChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Water', 'Land'],
+                datasets: [{
+                    data: [71, 29],
+                    backgroundColor: ['#4A90E2', '#8FBC8F'],
+                    borderWidth: 0
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        display: false
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

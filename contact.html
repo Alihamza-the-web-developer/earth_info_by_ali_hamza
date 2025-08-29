@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Earth Explorer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-globe-americas"></i>
+                <span>Earth Explorer</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="save-earth.html" class="nav-link">Save Earth</a></li>
+                <li><a href="earth-history.html" class="nav-link">History</a></li>
+                <li><a href="earth-info.html" class="nav-link">Info</a></li>
+                <li><a href="articles.html" class="nav-link">Articles</a></li>
+                <li><a href="facts.html" class="nav-link">Facts</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero contact-hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Get in <span class="gradient-text">Touch</span>
+                    </h1>
+                    <p class="hero-description">
+                        Have questions about our planet, want to collaborate on environmental projects, 
+                        or share your thoughts about Earth Explorer? We'd love to hear from you!
+                    </p>
+                </div>
+                <div class="hero-image">
+                    <div class="contact-visual">
+                        <div class="contact-icons">
+                            <div class="contact-icon email">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-icon globe">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <div class="contact-icon heart">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Information -->
+        <section class="contact-info">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-details">
+                        <h2>Contact Information</h2>
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-item-content">
+                                <h3>Email Address</h3>
+                                <p>kakarotgoku1237@gmail.com</p>
+                                <span>Send us your questions, suggestions, or collaboration ideas</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="contact-item-content">
+                                <h3>Website Creator</h3>
+                                <p>Ali Hamza</p>
+                                <span>8th Grade Student from Pakistan</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <div class="contact-item-content">
+                                <h3>Website</h3>
+                                <p>Earth Explorer</p>
+                                <span>Educational platform about our planet Earth</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-item-content">
+                                <h3>Response Time</h3>
+                                <p>24-48 Hours</p>
+                                <span>We try to respond as quickly as possible</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-section">
+                        <h2>Send us a Message</h2>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" required>
+                                <i class="fas fa-user form-icon"></i>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" name="email" required>
+                                <i class="fas fa-envelope form-icon"></i>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Choose a topic</option>
+                                    <option value="general">General Question</option>
+                                    <option value="environmental">Environmental Topic</option>
+                                    <option value="collaboration">Collaboration</option>
+                                    <option value="feedback">Website Feedback</option>
+                                    <option value="education">Educational Content</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <i class="fas fa-tag form-icon"></i>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" name="message" rows="6" required placeholder="Tell us what's on your mind..."></textarea>
+                                <i class="fas fa-comment form-icon"></i>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i>
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Contact Us -->
+        <section class="why-contact">
+            <div class="container">
+                <h2 class="section-title">Why Get in Touch?</h2>
+                <div class="reasons-grid">
+                    <div class="reason-card">
+                        <div class="reason-icon">
+                            <i class="fas fa-question-circle"></i>
+                        </div>
+                        <h3>Ask Questions</h3>
+                        <p>Have questions about Earth, environmental science, or any content on our website? We're here to help and provide accurate information.</p>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Share Ideas</h3>
+                        <p>Got ideas for new articles, features, or improvements to the website? Your suggestions help us make Earth Explorer even better.</p>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-icon">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <h3>Collaborate</h3>
+                        <p>Want to work together on environmental projects or educational content? We welcome collaboration from fellow Earth enthusiasts.</p>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Share Feedback</h3>
+                        <p>Tell us what you love about the website or what could be improved. Your feedback helps us create better content for everyone.</p>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Educational Support</h3>
+                        <p>Teachers, students, or parents looking for educational resources about Earth? We can help you find what you need.</p>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-icon">
+                            <i class="fas fa-globe-americas"></i>
+                        </div>
+                        <h3>Environmental Action</h3>
+                        <p>Want to take action to protect our planet? Let's discuss ways we can work together to make a positive environmental impact.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div class="container">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Who created Earth Explorer?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Earth Explorer was created by Ali Hamza, an 8th-grade student from Pakistan who is passionate about programming and environmental education. Despite his young age, Ali has mastered multiple programming languages and created this comprehensive educational platform.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Is the information on the website accurate?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes! All information on Earth Explorer is carefully researched and based on scientific sources. We strive to provide accurate, up-to-date information about our planet and environmental issues.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Can I use the content for educational purposes?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Absolutely! Our content is designed for educational purposes. Teachers, students, and anyone interested in learning about Earth can use our articles and information. Just remember to credit Earth Explorer when sharing our content.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>How often is the website updated?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We regularly update Earth Explorer with new articles, facts, and information. As environmental science evolves and new discoveries are made, we ensure our content reflects the latest knowledge.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>Can I contribute content to the website?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We welcome contributions from environmental enthusiasts, students, and educators! If you have well-researched content about Earth or environmental topics, please contact us to discuss potential collaboration.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h3>How can I support environmental conservation?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Check out our "Save Earth" page for practical tips! You can reduce energy consumption, recycle, use sustainable transportation, support renewable energy, and educate others about environmental issues.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact CTA -->
+        <section class="contact-cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Ready to Connect?</h2>
+                    <p>Don't hesitate to reach out! Whether you have questions, ideas, or just want to say hello, we'd love to hear from you.</p>
+                    <a href="mailto:kakarotgoku1237@gmail.com" class="btn btn-primary">
+                        <i class="fas fa-envelope"></i>
+                        Send Email Now
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-globe-americas"></i> Earth Explorer</h3>
+                    <p>Discover, learn, and protect our beautiful planet Earth.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="save-earth.html">Save Earth</a></li>
+                        <li><a href="earth-history.html">History</a></li>
+                        <li><a href="earth-info.html">Information</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="articles.html">Articles</a></li>
+                        <li><a href="facts.html">Facts</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope"></i> kakarotgoku1237@gmail.com</p>
+                    <p><i class="fas fa-globe"></i> Earth Explorer Website</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Earth Explorer. Created by Ali Hamza. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
